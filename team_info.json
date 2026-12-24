@@ -1,0 +1,22 @@
+{
+  "course": "CY 261 - Cryptography",
+  "project_title": "Classical Cryptanalysis, Modern Cryptography and Primality Testing",
+  "university": "Jordan University of Science and Technology",
+  "faculty": "Faculty of Computer and Information Technology - Department of Cybersecurity",
+  "semester": "Fall 2026",
+  "section": "2",
+  "team": "09",
+  "instructor": "",
+  "members": [
+    {"name": "Student Name 1 (Team Leader)", "id": "ID 1"},
+    {"name": "Student Name 2", "id": "ID 2"},
+    {"name": "Student Name 3", "id": "ID 3"},
+    {"name": "Student Name 4", "id": "ID 4"}
+  ],
+  "contributions": [
+    {"member": "Student Name 1", "tasks": "Vigenere cryptanalysis (Kasiski, IoC, chi-squared key recovery), column vs English frequency diagrams, vigenere_cipher.py; compiling the final report and submitting all files", "percent": "25%"},
+    {"member": "Student Name 2", "tasks": "Playfair cryptanalysis (digraph analysis, brute force of the 3-letter keyword, English scoring, 5x5 grid), playfair_cipher.py; introduction and conclusion of the final report", "percent": "25%"},
+    {"member": "Student Name 3", "tasks": "Phase 2 CrypTool experiments (AES, RSA, SHA-256), parameter tests, screenshots and project files; security and performance analysis", "percent": "25%"},
+    {"member": "Student Name 4", "tasks": "Phase 3 fermat.py and miller_rabin.py, test numbers, accuracy/reliability/timing comparison; references, contribution table and code review", "percent": "25%"}
+  ]
+}
