@@ -1,6 +1,5 @@
-# CY 261 Cryptography – Term Project (Section 2, Team 09)
+# Cryptography
 
-Jordan University of Science and Technology – Fall 2026
 
 The project has three phases:
 
