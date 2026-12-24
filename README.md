@@ -43,7 +43,7 @@ V W X Y Z
 | `vigenere_cipher.py` | Kasiski examination, IoC, chi-squared key recovery, decryption, 4 diagrams | Person 1 |
 | `playfair_cipher.py` | Digraph analysis, keyword brute force, English scoring, 5×5 grid, decryption, 3 diagrams | Person 2 |
 | `build_phase1_report.py` | Re-runs both analyses and builds the Phase 1 report (HTML + PDF) | Persons 1 & 2 |
-| `input/` | The two ciphertexts assigned to Team 09 | – |
+| `input/` | The two ciphertexts | – |
 | `output/` | Recovered plaintexts and all Phase 1 diagrams | Persons 1 & 2 |
 | `report/Team2_09_Phase1.pdf` | Phase 1 report | Persons 1 & 2 |
 | `docs/final_report_introduction.md` | Introduction for the final report | Person 2 |
